@@ -4,7 +4,8 @@ version = "0.1.0"
 description = "ComfyUI nodes for TDS (太极调度层): expose local VRAM pressure and edition quota as workflow inputs."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { file = "LICENSE" }
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 authors = [{ name = "LAOMENG" }]
 keywords = ["comfyui", "vram", "local-ai", "scheduler", "tds"]
 classifiers = [
@@ -23,6 +24,10 @@ PublisherId = "mxh678988"
 DisplayName = "TDS 太极调度层节点"
 Icon = ""
 requires-comfyui = ">=0.3.0"
+
+[tool.setuptools]
+# 显式声明，避免 flat-layout 自动发现把无关目录当成顶层包
+packages = ["nodes"]
 
 [build-system]
 requires = ["setuptools>=61"]
