@@ -52,17 +52,15 @@ git clone https://github.com/mxh678988/LMSL-TDS-ComfyNode.git
 pip install -r requirements.txt
 ```
 
-**方式二（待收录生效）**：本包已提交 Comfy Registry（node id `lmsl-tds-nodes`，版本 `0.1.0` 正在平台审核）。审核转正后可用：
+**方式二（已在 Comfy Registry 收录）**：版本 `0.1.0` 已转为 `NodeVersionStatusActive`，可在 ComfyUI-Manager 的 `Custom Nodes Manager` 里搜 `lmsl-tds-nodes` 安装，或用 comfy-cli：
 
 ```bash
 comfy node install lmsl-tds-nodes
 ```
 
-或 ComfyUI-Manager → `Custom Nodes Manager` → 搜 `lmsl-tds-nodes` → Install。
-
-> 审核转正之前，Manager 里搜不到本节点，`comfy node install` 也可能取不到可安装版本——这不是故障，是收录流程还没走完。以 [Registry 节点页](https://registry.comfy.org/nodes/lmsl-tds-nodes) 的版本状态为准。
+> `comfy node install` 依赖 ComfyUI-Manager 的 `cm-cli`，而 comfy-cli 只在 Manager 以 **pip 包形态**（`comfyui_manager`）安装时才启用该集成。Manager 若是以 git clone 方式放在 `custom_nodes/` 下（legacy clone），这条命令会报 `ComfyUI-Manager not found`——那是 comfy-cli 的既定限制，不是本包的问题，改用 Manager GUI 安装即可。
 >
-> Windows 上使用 `comfy node install` / `comfy node publish` 前，请先确保 `git` 在 PATH 中，否则 comfy-cli 会报 `Bad git executable`，或静默退化为全量打包。
+> Windows 上使用 `comfy node install` / `comfy node publish` 前，请确认 `git` 在 PATH 中，否则 comfy-cli 会报 `Bad git executable`，或静默退化为全量打包。
 
 `tds-core` 未安装时节点仍能加载，只是 `tds` 字段降级为 `available: false`，显存部分照常工作。
 
