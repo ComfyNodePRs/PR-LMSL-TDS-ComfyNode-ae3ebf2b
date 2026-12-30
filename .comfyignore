@@ -8,3 +8,7 @@ tests/
 .idea/
 __pycache__/
 *.pyc
+.ruff_cache/
+.pytest_cache/
+node.zip
+*.egg-info/
