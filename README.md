@@ -44,15 +44,25 @@
 
 ## 安装
 
-**方式一（推荐）**：ComfyUI-Manager → `Custom Nodes Manager` → 搜 `lmsl-tds-nodes` → Install → 重启。
-
-**方式二（手动）**：
+**方式一（当前可用，推荐）**：
 
 ```bash
 cd ComfyUI/custom_nodes
 git clone https://github.com/mxh678988/LMSL-TDS-ComfyNode.git
 pip install -r requirements.txt
 ```
+
+**方式二（待收录生效）**：本包已提交 Comfy Registry（node id `lmsl-tds-nodes`，版本 `0.1.0` 正在平台审核）。审核转正后可用：
+
+```bash
+comfy node install lmsl-tds-nodes
+```
+
+或 ComfyUI-Manager → `Custom Nodes Manager` → 搜 `lmsl-tds-nodes` → Install。
+
+> 审核转正之前，Manager 里搜不到本节点，`comfy node install` 也可能取不到可安装版本——这不是故障，是收录流程还没走完。以 [Registry 节点页](https://registry.comfy.org/nodes/lmsl-tds-nodes) 的版本状态为准。
+>
+> Windows 上使用 `comfy node install` / `comfy node publish` 前，请先确保 `git` 在 PATH 中，否则 comfy-cli 会报 `Bad git executable`，或静默退化为全量打包。
 
 `tds-core` 未安装时节点仍能加载，只是 `tds` 字段降级为 `available: false`，显存部分照常工作。
 
