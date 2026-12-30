@@ -1,0 +1,29 @@
+[project]
+name = "lmsl-tds-nodes"
+version = "0.1.0"
+description = "ComfyUI nodes for TDS (太极调度层): expose local VRAM pressure and edition quota as workflow inputs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "LAOMENG" }]
+keywords = ["comfyui", "vram", "local-ai", "scheduler", "tds"]
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+]
+dependencies = ["tds-core>=0.4.1"]
+
+[project.urls]
+Repository = "https://github.com/mxh678988/LMSL-TDS-ComfyNode"
+Homepage = "https://mxh678988.github.io/LMSL-TDS/"
+"Parent project" = "https://github.com/mxh678988/LMSL-TDS"
+
+[tool.comfy]
+PublisherId = "mxh678988"
+DisplayName = "TDS 太极调度层节点"
+Icon = ""
+requires-comfyui = ">=0.3.0"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

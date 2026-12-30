@@ -1,0 +1,2 @@
+# 运行时依赖：只依赖 TDS 公共库，不引入额外重依赖（torch 由 ComfyUI 自带）
+tds-core>=0.4.1

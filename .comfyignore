@@ -1,0 +1,10 @@
+# Comfy Registry 打包排除项（语法同 .gitignore）
+# 开发与文档资料不进发布归档
+docs/
+tests/
+*.psd
+*.png.bak
+.vscode/
+.idea/
+__pycache__/
+*.pyc
